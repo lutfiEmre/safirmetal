@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.clip-triangle {
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 44px; /* Eğik kesim genişliği */
+    background-color: "#161921";
+    transform: skewX(-20deg); /* Eğik açıyı ayarlayın */
+  }
+  .clip-triangle1 {
+    position: absolute;
+    left: 40px;
+    top: 0;
+    bottom: 0;
+    width: 44px; /* Eğik kesim genişliği */
+    background-color: "#161921";
+    transform: skewX(-20deg); /* Eğik açıyı ayarlayın */
+  }
+  @layer utilities {
+    .backface-hidden {
+      backface-visibility: hidden;
+    }
+  
+    .transform-style-preserve-3d {
+      transform-style: preserve-3d;
+    }
+  
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+  
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+  }
+
+  @keyframes ripple {
+    0% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    50% {
+      opacity: 0.5;
+    }
+    100% {
+      transform: scale(4);
+      opacity: 0;
+    }
+  }
+  .animate-ripple {
+    animation: ripple 1.5s linear infinite;
+  }
+  @layer utilities {
+    .custom-gradient {
+      background: repeating-linear-gradient(45deg, #F7F7F7 0%, rgba(239, 239, 239, 0.05) 180px, #E0E0E0 181px);
+    }
+  }

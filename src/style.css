@@ -1,0 +1,4 @@
+.thick-border {
+    border: 10px solid black; /* Kenarlık kalınlığı ve rengi */
+    border-radius: 50%; /* Eğer resim yuvarlaksa */
+  }
